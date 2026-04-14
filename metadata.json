@@ -1,0 +1,5 @@
+{
+  "name": "Reyz Coffee",
+  "description": "A comprehensive, enterprise-grade Point of Sale system with real-time analytics, table management, KDS, shift management, and multi-payment support.",
+  "requestFramePermissions": ["camera", "usb"]
+}
